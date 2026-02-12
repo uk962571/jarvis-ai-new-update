@@ -1,0 +1,7 @@
+{
+  "name": "JARVIS Personal Assistant 2026",
+  "description": "A sophisticated AI assistant with voice interaction, system command simulation, and a high-tech HUD interface powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
